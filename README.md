@@ -1,12 +1,9 @@
 <p align="center">
-  <a href="https://mirza.is-a.dev">
-    <img src="./assets/header.svg" alt="MIRZA // Systems Engineering & Local AI" width="100%" />
-  </a>
+  <img src="./assets/header.svg" alt="ZANE // Systems Engineering & Local AI" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://mirza.is-a.dev"><img src="https://img.shields.io/badge/PORTFOLIO-MIRZA.IS--A.DEV-E11D2E?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://discord.gg/SxHNkeURdJ"><img src="https://img.shields.io/badge/DISCORD-KAZEMIR--ZANE-121212?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+  <a href="https://discord.gg/SxHNkeURdJ"><img src="https://img.shields.io/badge/DISCORD-KAZEMIR--ZANE-E11D2E?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
   <a href="https://www.instagram.com/mzaa_andr/"><img src="https://img.shields.io/badge/INSTAGRAM-@MZAA__ANDR-121212?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://steamcommunity.com/id/KazemirZane/"><img src="https://img.shields.io/badge/STEAM-KAZEMIRZANE-121212?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"/></a>
 </p>
@@ -15,19 +12,7 @@
 
 ### `01 // OVERVIEW`
 
-Computer Systems Engineering at **UNPAB** (GPA 3.86). Architecting **Arch Linux / Hyprland** workstations, local **LLM & speech inference** pipelines, self-hosted services, and high-reliability remote operations.
-
-```console
-mirza@arch ~ ❯ fastfetch --summary
-user      Pria Andara Mirza (Kazemir-Zane)
-os        Arch Linux (x86_64) · Hyprland (Wayland · Caelestia)
-shell     Fish · Agentic CLI & MCP Tooling
-models    qwen2.5-coder:32b · qwen3:8b · llama3.1:8b (Ollama)
-speech    Whisper (STT) · Piper (TTS)
-edge      Cloudflare Tunnel · Self-Hosted Flask Services
-ops       rainyfeel · senseigamesshop · digibross
-degree    B.S. Computer Systems · UNPAB (GPA 3.86)
-```
+Systems engineering and infrastructure. Architecting **Arch Linux / Hyprland** workstations, local **LLM & speech inference** pipelines, self-hosted services, and high-reliability remote operations.
 
 ---
 
@@ -46,10 +31,9 @@ degree    B.S. Computer Systems · UNPAB (GPA 3.86)
 
 | Index | Build | Status | Architecture |
 | :---: | :--- | :---: | :--- |
-| `01` | **[mirza.is-a.dev](https://mirza.is-a.dev)** ([source](https://github.com/Kazemir-Zane/just-about-me)) | `PRODUCTION` | Modular Swiss editorial portfolio with live Discord/Spotify/YouTube Music telemetry, interactive Fish shell, and Lenis + GSAP motion. |
-| `02` | **Self-Hosted Audio & System Controller** | `ACTIVE` | Python Flask control plane managing local workstation audio and services over Cloudflare Tunnel. |
-| `03` | **Automated Server & Community Ops** | `PRODUCTION` | Control panel administration, Discord automation, and Paper/Geyser server infrastructure across remote storefronts. |
-| `04` | **Local AI Inference Stack** | `ACTIVE` | Offline coding and speech pipeline combining Ollama (Qwen 32B/8B, Llama 3.1), Whisper STT, Piper TTS, and MCP tooling. |
+| `01` | **Self-Hosted Audio & System Controller** | `ACTIVE` | Python Flask control plane managing local workstation audio and services over Cloudflare Tunnel. |
+| `02` | **Automated Server & Community Ops** | `PRODUCTION` | Control panel administration, Discord automation, and Paper/Geyser server infrastructure across remote storefronts. |
+| `03` | **Local AI Inference Stack** | `ACTIVE` | Offline coding and speech pipeline combining Ollama (Qwen 32B/8B, Llama 3.1), Whisper STT, Piper TTS, and MCP tooling. |
 
 ---
 
@@ -57,7 +41,7 @@ degree    B.S. Computer Systems · UNPAB (GPA 3.86)
 
 <p align="center">
   <a href="https://discord.com/users/1089547617521913987">
-    <img src="https://lanyard.cnrad.dev/api/1089547617521913987?theme=dark&bg=0A0A0A&borderRadius=0px&idleMessage=Arch%20Linux%20%C2%B7%20Hyprland" alt="Live Discord Presence" />
+    <img src="https://lanyard.cnrad.dev/api/1089547617521913987?theme=dark&bg=0A0A0A&borderRadius=0px&hideActivity=whenNotUsed" alt="Live Discord Presence" />
   </a>
 </p>
 
@@ -68,7 +52,5 @@ degree    B.S. Computer Systems · UNPAB (GPA 3.86)
 ---
 
 <p align="center">
-  <a href="https://mirza.is-a.dev">
-    <img src="./assets/footer.svg" alt="MIRZA // DEV" width="100%" />
-  </a>
+  <img src="./assets/footer.svg" alt="KAZEMIR ZANE" width="100%" />
 </p>

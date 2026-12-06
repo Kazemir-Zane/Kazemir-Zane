@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="MIRZA — Systems Engineering and Local AI">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#141414" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="crimsonGlow" cx="74%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#E11D2E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+      .sans { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif; }
+      .display { font-family: 'Impact', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="#0A0A0A"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="1200" height="320" fill="url(#crimsonGlow)"/>
+  <rect x="1" y="1" width="1198" height="318" fill="none" stroke="#222222" stroke-width="2"/>
+  <rect x="0" y="0" width="6" height="320" fill="#E11D2E"/>
+
+  <rect x="56" y="22" width="84" height="26" rx="13" fill="#E11D2E"/>
+  <text x="98" y="39" fill="#FFFFFF" font-size="11" font-weight="700" letter-spacing="1.6" text-anchor="middle" class="mono">SYSTEMS</text>
+
+  <rect x="148" y="22" width="92" height="26" rx="13" fill="#141414" stroke="#2B2B2B" stroke-width="1"/>
+  <text x="194" y="39" fill="#E5E5E5" font-size="11" font-weight="600" letter-spacing="1.4" text-anchor="middle" class="mono">LOCAL AI</text>
+
+  <rect x="248" y="22" width="58" height="26" rx="13" fill="#141414" stroke="#2B2B2B" stroke-width="1"/>
+  <text x="277" y="39" fill="#E5E5E5" font-size="11" font-weight="600" letter-spacing="1.4" text-anchor="middle" class="mono">OPS</text>
+
+  <text x="1144" y="40" fill="#888888" font-size="12" letter-spacing="1.8" text-anchor="end" class="mono">SUMATERA UTARA, ID · UTC+7 · MIRZA.IS-A.DEV</text>
+
+  <line x1="56" y1="72" x2="1144" y2="72" stroke="#1E1E1E" stroke-width="1"/>
+
+  <text x="56" y="210" font-size="136" font-weight="900" letter-spacing="4" class="display">
+    <tspan fill="#FFFFFF">MIR</tspan><tspan fill="#E11D2E">Z</tspan><tspan fill="#FFFFFF">A</tspan>
+  </text>
+
+  <text x="1144" y="132" fill="#E11D2E" font-size="13" font-weight="700" letter-spacing="2.2" text-anchor="end" class="mono">01 // PROFILE</text>
+  <text x="1144" y="170" fill="#FFFFFF" font-size="28" font-weight="800" letter-spacing="1.6" text-anchor="end" class="sans">PRIA ANDARA MIRZA</text>
+  <text x="1144" y="198" fill="#A3A3A3" font-size="13" letter-spacing="1.2" text-anchor="end" class="mono">B.S. COMPUTER SYSTEMS · UNPAB (3.86)</text>
+  <text x="1144" y="222" fill="#737373" font-size="12.5" letter-spacing="1.2" text-anchor="end" class="mono">ARCH LINUX · HYPRLAND · OLLAMA · OPS</text>
+
+  <line x1="56" y1="262" x2="1144" y2="262" stroke="#1E1E1E" stroke-width="1"/>
+
+  <circle cx="64" cy="291" r="4.5" fill="#E11D2E" class="pulse"/>
+  <text x="82" y="295" fill="#D4D4D4" font-size="12.5" font-weight="600" letter-spacing="2" class="mono">
+    <tspan>SYSTEMS ENGINEERING</tspan><tspan fill="#E11D2E">  ✦  </tspan><tspan>LOCAL AI INFRASTRUCTURE</tspan><tspan fill="#E11D2E">  ✦  </tspan><tspan>LINUX ARCHITECTURE</tspan><tspan fill="#E11D2E">  ✦  </tspan><tspan>REMOTE OPERATIONS</tspan>
+  </text>
+</svg>
